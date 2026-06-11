@@ -1,0 +1,52 @@
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background-color 0.5s ease;
+}
+
+.timer-container {
+    text-align: center;
+    background: #1e1e1e;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+#time-display {
+    font-size: 5rem;
+    font-weight: bold;
+    margin: 20px 0;
+    font-variant-numeric: tabular-nums;
+}
+
+button {
+    background-color: #38bdf8;
+    color: #121212;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* This class will be applied by JavaScript during a break */
+body.break-mode {
+    background-color: #ff0055;
+    color: #ffffff;
+}
+
+body.break-mode .timer-container {
+    background: rgba(0, 0, 0, 0.7);
+}
