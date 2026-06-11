@@ -40,8 +40,6 @@ button {
 button:hover {
     transform: scale(1.05);
 }
-
-/* This class will be applied by JavaScript during a break */
 body.break-mode {
     background-color: #ff0055;
     color: #ffffff;
